@@ -1,0 +1,14 @@
+{
+    "name": "orvn",
+    "version": "0.0.1",
+    "description": "A command-line tool",
+    "workspaces": [
+        "packages/*"
+    ],
+    "scripts": {
+        "dev:cli": "bun run --watch packages/cli/src/index.tsx"
+    },
+    "dependencies": {
+        "@types/react": "^19.2.15"
+    }
+}
